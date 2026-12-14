@@ -1,0 +1,70 @@
+/*
+ * SELENE — First Light · Design tokens (mini 4)
+ * ---------------------------------------------------------------------------
+ * The project palette, agreed across all four modules:
+ *   graphite / navy  surfaces and rules
+ *   warm white       primary ink and the single primary action
+ *   regolith gray    secondary ink
+ *   restrained amber attention states and the active mission state
+ *   Earth blue       Earth-relative data and confirmed states
+ * No red: a critical reading is marked by amber plus hatching, so the eye
+ * reads "attention" without an alarm colour fighting the scene.
+ */
+
+:root {
+  /* Surfaces */
+  --void: #05080e;
+  --navy-900: #080d16;
+  --navy-800: #0b1220;
+  --navy-700: #101a29;
+  --slate: #15202f;
+  --slate-2: #1a2636;
+
+  /* Rules */
+  --rule: rgba(168, 186, 214, 0.16);
+  --rule-soft: rgba(168, 186, 214, 0.08);
+  --rule-strong: rgba(168, 186, 214, 0.3);
+
+  /* Ink */
+  --bone: #f3eee5;
+  --bone-2: rgba(243, 238, 229, 0.72);
+  --bone-3: rgba(243, 238, 229, 0.44);
+  --regolith: #8d9199;
+  --regolith-dim: rgba(141, 145, 153, 0.5);
+
+  /* Accents */
+  --amber: #e5a13c;
+  --amber-soft: rgba(229, 161, 60, 0.13);
+  --amber-line: rgba(229, 161, 60, 0.45);
+  --earth: #4c8cd6;
+  --earth-soft: rgba(76, 140, 214, 0.14);
+  --earth-line: rgba(76, 140, 214, 0.42);
+
+  /* Type */
+  --font-mono: ui-monospace, "SFMono-Regular", "SF Mono", "JetBrains Mono", Menlo,
+    Consolas, "Liberation Mono", monospace;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+
+  --text-2xs: 9px;
+  --text-xs: 10px;
+  --text-sm: 11.5px;
+  --text-md: 13px;
+  --text-lg: 15px;
+
+  /* Geometry */
+  --radius: 2px;
+  --radius-lg: 3px;
+  --gap: 10px;
+  --pad: 12px;
+
+  /* Glass */
+  --glass: rgba(8, 13, 22, 0.84);
+  --glass-strong: rgba(6, 10, 18, 0.93);
+  --blur: saturate(118%) blur(16px);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur: 240ms;
+}
